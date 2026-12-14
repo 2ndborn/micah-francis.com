@@ -16,6 +16,8 @@ import augustusImg from '../assets/augustusImg.webp';
 import augustusThumb from '../assets/augustusThumb.webp';
 import zenImage from '../assets/zen_image.webp';
 import zenThumb from '../assets/zen_thumb.webp';
+import numCalImage from '../assets/numcal.webp';
+import numCalThumb from '../assets/numcal_thumb.webp';
 
 export const portfolioData = [
         {
@@ -155,6 +157,19 @@ export const portfolioData = [
             imageAlt: "Zen Prep website image",
             thumb: zenThumb,
             thumbAlt: "Zen Prep website thumbnail and link to site",
+            backgroundImage: "center center"
+        },
+        {
+            id: 10,
+            name: "NumCal",
+            description: `A website I to help users calculate their numerology profile.`,
+            website: "https://2ndborn.github.io/num-cal/index.html",
+            github: "https://github.com/2ndborn/num-cal/tree/main",
+            languages: ["HTML", "CSS", "JavaScript"],
+            image: numCalImage,
+            imageAlt: "Zen Prep website image",
+            thumb: numCalThumb,
+            thumbAlt: "NumCal website thumbnail and link to site",
             backgroundImage: "center center"
         },
     ]
